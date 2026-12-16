@@ -4,7 +4,7 @@ import pandas as pd
 import joblib
 
 model = joblib.load("best_model.joblib")
-vectorizer = joblib.load("tfidf_vectorizer.joblib")
+vectorizer = joblib.load("tfidf_vectorizer2.joblib")
 
 st.title("Teaching Evaluation Sentiment Analysis")
 
